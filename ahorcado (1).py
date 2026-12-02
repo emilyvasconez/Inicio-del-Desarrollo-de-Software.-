@@ -123,13 +123,12 @@ def main():
     while seguir:
         jugar_partida()
         opcion = ""
-        while opcion not in ("si", "no"):        # valida la respuesta del menú
-            opcion = input("\n¿Jugar otra vez? (si/no): ").strip().lower()
-        if opcion == "no":
+        while opcion not in ("s", "n"):        # valida la respuesta del menú
+            opcion = input("\n¿Jugar otra vez? (s/n): ").strip().lower()
+        if opcion == "n":
             seguir = False
     print("¡Gracias por jugar! Hasta pronto.")
 
 
 if __name__ == "__main__":
     main()
-
